@@ -41,4 +41,4 @@ FastAPI, Redis, React, Docker, GitHub Actions. K8s optional.
 
 Built by [Mamoon Idrees](https://github.com/mamoon57) — platform/devops background, adding LLM bits on top.
 
-**Canonical repo:** [github.com/mamoon57/ai-devops-orchestrator](https://github.com/mamoon57/ai-devops-orchestrator) (use this on CV — clean history, Mamoon Idrees only).
+**Repo:** [github.com/mamoon57/ai-devops-platform](https://github.com/mamoon57/ai-devops-platform) · Mamoon Idrees only on `main`.

@@ -22,7 +22,7 @@ Portfolio repos for CV, ATS, and interview talking points.
 | Field | Value |
 |-------|-------|
 | **Status** | `live` |
-| **Repo** | https://github.com/mamoon57/ai-devops-orchestrator |
+| **Repo** | https://github.com/mamoon57/ai-devops-platform |
 | **Role fit** | Senior Software Developer · AWS · AI-driven development · CI/CD · production ops |
 
 ### One-liner (CV / LinkedIn)
@@ -48,8 +48,8 @@ Side-project platform that ingests code (GitHub webhook or upload), runs a CI/CD
 ### Run locally
 
 ```bash
-git clone https://github.com/mamoon57/ai-devops-orchestrator.git
-cd ai-devops-orchestrator
+git clone https://github.com/mamoon57/ai-devops-platform.git
+cd ai-devops-platform
 cp .env.example .env
 docker compose up --build
 # API: http://localhost:8000/docs
@@ -139,10 +139,10 @@ CKA-style Pod, ReplicaSet, Deployment YAML labs.
 
 ---
 
-## Repo naming note
+## Repo note
 
-**Use:** `ai-devops-orchestrator` (clean repo, Mamoon Idrees commits only)  
-**Retire:** `ai-devops-platform` (old repo — closed PR history; do not link on CV)
+**Live repo:** `mamoon57/ai-devops-platform` — all `main` commits by Mamoon Idrees.  
+Closed PR #1 is old history only; link **`/tree/main`**, not the closed PR.
 
 ---
 
